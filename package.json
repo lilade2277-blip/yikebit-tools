@@ -1,0 +1,12 @@
+{
+  "name": "yikebit-tools",
+  "version": "1.0.0",
+  "description": "Convert gold weights and bitcoin amounts using supplied USD prices.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "gold-to-btc": "bin/gold-to-btc.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "repository": "https://yikebit.com",
+  "homepage": "https://yikebit.com"
+}
